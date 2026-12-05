@@ -354,6 +354,7 @@
   .tester-perks { display: flex; flex-wrap: wrap; gap: 12px 26px; justify-content: center; margin: 0 0 28px; padding: 0; list-style: none; }
   .tester-perks li { display: inline-flex; align-items: center; gap: 9px; font-size: .97rem; color: var(--ink-soft); font-weight: 600; }
   .tester-perks svg { color: var(--orange-500); flex: none; }
+  .tester-cta { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
   .tester-note { margin: 16px 0 0; font-size: .85rem; color: var(--muted); }
 
   /* ---------- Mascota (vídeo de marca) ---------- */
@@ -772,8 +773,17 @@
         <li><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm-1 14-4-4 1.4-1.4L11 12.2l5.6-5.6L18 8l-7 8z"/></svg> Acceso anticipado a la app</li>
         <li><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm-1 14-4-4 1.4-1.4L11 12.2l5.6-5.6L18 8l-7 8z"/></svg> Tu opinión da forma a GymPo</li>
       </ul>
-      <a class="btn" href="mailto:jron@gympoapp.com?subject=Quiero%20ser%20tester%20de%20GymPo&body=Hola%2C%20quiero%20ser%20tester%20de%20GymPo.%0ADispositivo%3A%20(Android%20o%20iPhone)%0ACorreo%20de%20mi%20cuenta%20(Google%2FApple)%3A%20">Quiero ser tester</a>
-      <p class="tester-note">Plazas limitadas · Android y iOS · Te enviamos el enlace de prueba por correo</p>
+      <div class="tester-cta">
+        <a class="btn" href="https://testflight.apple.com/join/Xwz65D8d" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.7c0-2.2 1.8-3.3 1.9-3.4-1-1.5-2.6-1.7-3.2-1.7-1.4-.1-2.6.8-3.3.8-.7 0-1.7-.8-2.8-.8-1.5 0-2.8.8-3.6 2.1-1.5 2.7-.4 6.6 1.1 8.8.7 1 1.6 2.2 2.7 2.2 1.1 0 1.5-.7 2.8-.7 1.3 0 1.6.7 2.8.7 1.1 0 1.9-1.1 2.6-2.1.8-1.2 1.2-2.4 1.2-2.5-.1 0-2.2-.9-2.2-3.4zM14.3 6.2c.6-.7 1-1.7.9-2.7-.9 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6 1 .1 1.9-.5 2.5-1.2z"/></svg>
+          Probar en iPhone
+        </a>
+        <a class="btn ghost" href="mailto:jron@gympoapp.com?subject=Quiero%20ser%20tester%20de%20GymPo%20(Android)&body=Hola%2C%20quiero%20ser%20tester%20de%20GymPo%20en%20Android.%0ACorreo%20de%20mi%20cuenta%20de%20Google%3A%20">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"></rect><line x1="11" y1="18" x2="13" y2="18"></line></svg>
+          Soy Android, apúntame
+        </a>
+      </div>
+      <p class="tester-note">iPhone: entras al instante por TestFlight · Android: te enviamos el enlace por correo (déjanos tu cuenta de Google)</p>
     </div>
   </div>
 </section>
